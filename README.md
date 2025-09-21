@@ -1,9 +1,9 @@
 #  Amigo Secreto
 
-Um projeto divertido para sortear amigos secretos de forma aleatória!
+Um projeto para sortear amigos secretos de forma aleatória!
 
 ##  Preview
-[Coloque uma imagem ou gif mostrando seu projeto funcionando]
+![amigo-secreto-desafio](https://github.com/user-attachments/assets/fd85c086-27d7-4f2f-8d38-c46157393a79)
 
 ##  Funcionalidades
 
