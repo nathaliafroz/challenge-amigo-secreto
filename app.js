@@ -32,6 +32,7 @@ function atualizarLista() {
     
 }
 
+// Esta função sorteia um amigo secreto
 function sortearAmigo() {
     if(amigos.length === 0){
         alert('Por favor, adicione pelo menos um amigo antes de sortear.');
@@ -44,3 +45,12 @@ function sortearAmigo() {
     let resultado = document.getElementById('resultado');
     resultado.innerHTML = '<li>O amigo secreto é: <strong>' + amigoSorteado + '</strong>!</li>';
 }
+
+// Ação de clicar na tecla  Enter para adicionar nome
+let campoTexto = document.getElementById('amigo');
+campoTexto.addEventListener('keypress', function(event){
+    if (event.key=== 'Enter' || event.key === 13){
+        adicionarAmigo();
+    }
+
+});
