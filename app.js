@@ -18,6 +18,17 @@ function adicionarAmigo(){
 }
 
 function atualizarLista() {
+     let listaAmigos = document.getElementById('listaAmigos');
+    listaAmigos.innerHTML = '';
+
+    for (let i = 0; i < amigos.length; i++){
+        let itemLista = document.createElement('li');
+
+        itemLista.textContent=amigos[i];
+
+        listaAmigos.appendChild(itemLista);
+    }
+
     
 }
 
