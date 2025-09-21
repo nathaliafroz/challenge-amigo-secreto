@@ -33,5 +33,14 @@ function atualizarLista() {
 }
 
 function sortearAmigo() {
-    
+    if(amigos.length === 0){
+        alert('Por favor, adicione pelo menos um amigo antes de sortear.');
+        return;
+    }
+
+    let numeroSorteado =  parseInt(Math.random() * amigos.length);
+    let amigoSorteado = amigos[numeroSorteado];
+
+    let resultado = document.getElementById('resultado');
+    resultado.innerHTML = '<li>O amigo secreto é: <strong>' + amigoSorteado + '</strong>!</li>';
 }
